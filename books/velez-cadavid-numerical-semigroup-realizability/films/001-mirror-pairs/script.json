@@ -1,0 +1,22 @@
+{
+  "voice": "af_heart",
+  "speed": 0.94,
+  "say": {},
+  "music": {"bpm": 80, "progression": "a-minor"},
+  "scenes": [
+    {"id": "gaps", "name": "THE TARGET", "lead": 1, "tail": 1, "lines": [
+      ["Add as many threes and fives as you like. You can make eight, nine, and ten, but not seven.", "用任意多个 3 和 5 相加，能凑出 8、9、10，却凑不出 7。"],
+      ["The only gaps are one, two, four, and seven. Can jumps around a circle reproduce exactly those gaps?", "缺口只有 1、2、4、7。圆环上的跳距能恰好重现这些缺口吗？"]
+    ]},
+    {"id": "reflect", "name": "THE MIRROR TEST", "lead": 1, "tail": 1, "lines": [
+      ["Each jump gives two numbers at equal distances from the longest jump. At five, the partner of three is seven. That fails.", "每种跳距产生两个数，它们到最大跳距的距离相等。中心是 5 时，3 的伙伴是缺口 7，因此失败。"],
+      ["At eight, the partners of three and five are thirteen and eleven. Both are already in the target.", "中心改为 8 时，3 和 5 的伙伴是 13 和 11。两者都已经属于目标。"],
+      ["So jumps of three, five, and eight recover the target. The two small generators force their paired jumps.", "因此跳距 3、5、8 能实现目标。两个小生成元分别强制选入相应的跳距。"]
+    ]},
+    {"id": "recover", "name": "THE LAST COLUMN", "lead": 1, "tail": 2, "lines": [
+      ["Now group the gaps by remainder modulo eight. The first six nonzero columns contain three gaps.", "现在按模 8 的余数排列缺口。前六个非零余数列里共有三个缺口。"],
+      ["The stable global data give four gaps in total. Column zero has none, so column seven has the last gap.", "稳定的全局数据给出四个缺口。第 0 列没有缺口，所以最后一个缺口在第 7 列。"],
+      ["That column starts belonging to the target at fifteen. Counting the missing entries tells us where each column begins.", "这一列从 15 开始属于目标。数出缺失项，就知道每列从哪里开始。"]
+    ]}
+  ]
+}

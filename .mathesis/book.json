@@ -1,0 +1,79 @@
+{
+  "book": "velez-cadavid-numerical-semigroup-realizability",
+  "pending_claims": [],
+  "results": {
+    "cor-large": {
+      "claim": "collected:velez-cadavid-numerical-semigroup-realizability:2:s3",
+      "compared_public_gid": "D5/S3/Arith/Additive/NumericalSemigroupRealizability.result",
+      "comparison_commit": "8acf7efa41af7fc9ddbbd39571e7ef73462f4509",
+      "comparison_verdict": "special case",
+      "formalization_request": {
+        "label": "Prescribed maximum and least jump set",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/461"
+      },
+      "gids": []
+    },
+    "cor-ordinary": {
+      "claim": "collected:velez-cadavid-numerical-semigroup-realizability:2:s4",
+      "compared_public_gid": null,
+      "comparison_commit": "8acf7efa41af7fc9ddbbd39571e7ef73462f4509",
+      "comparison_verdict": "none",
+      "formalization_request": {
+        "label": "Prescribed maximum and least jump set",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/461"
+      },
+      "gids": []
+    },
+    "cor-prime": {
+      "claim": "collected:velez-cadavid-numerical-semigroup-realizability:2:s6",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "formalization_request": {
+        "label": "Stable spectral reconstruction and proper-divisor obstruction",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/462"
+      },
+      "gids": []
+    },
+    "cor-recover": {
+      "claim": "collected:velez-cadavid-numerical-semigroup-realizability:2:s5",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "formalization_request": {
+        "label": "Stable spectral reconstruction and proper-divisor obstruction",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/462"
+      },
+      "gids": []
+    },
+    "lem-generators": {
+      "claim": "collected:velez-cadavid-numerical-semigroup-realizability:2:s1",
+      "compared_public_gid": null,
+      "comparison_commit": "8acf7efa41af7fc9ddbbd39571e7ef73462f4509",
+      "comparison_verdict": "none",
+      "formalization_request": {
+        "label": "Prescribed maximum and least jump set",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/461"
+      },
+      "gids": []
+    },
+    "thm-criterion": {
+      "claim": "collected:velez-cadavid-numerical-semigroup-realizability:2:s2",
+      "compared_public_gid": "D5/S3/Arith/Additive/NumericalSemigroupRealizability.result",
+      "comparison_commit": "8acf7efa41af7fc9ddbbd39571e7ef73462f4509",
+      "comparison_verdict": "variant",
+      "formalization_request": {
+        "label": "Prescribed maximum and least jump set",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/461"
+      },
+      "gids": []
+    }
+  },
+  "stage": "complete",
+  "titles": {
+    "en": "Vélez Caicedo and Cadavid's numerical-semigroup realizability question: prescribed maxima and reduced spectral data",
+    "zh": "Vélez Caicedo and Cadavid's numerical-semigroup realizability question: prescribed maxima and reduced spectral data"
+  },
+  "version": 2,
+  "work": "velez-cadavid-numerical-semigroup-realizability"
+}

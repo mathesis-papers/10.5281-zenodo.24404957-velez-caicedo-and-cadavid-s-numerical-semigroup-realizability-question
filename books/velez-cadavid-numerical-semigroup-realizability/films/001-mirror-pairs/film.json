@@ -1,0 +1,27 @@
+{
+  "duration": "1:03",
+  "id": "001-mirror-pairs",
+  "lean": [],
+  "narration": {
+    "engine": "Kokoro-82M v1.0 (onnx)",
+    "language": "en",
+    "voice": "af_heart"
+  },
+  "outputs": {
+    "cover": "velez-cadavid-numerical-semigroup-realizability_001_cover.jpg",
+    "narrated_720p": "velez-cadavid-numerical-semigroup-realizability_001_720p_narrated.mp4"
+  },
+  "publication_basis": "pinned",
+  "released": "2026-11-23",
+  "resolution": "1280x720@30",
+  "style": "trureturing cyberpunk · deterministic canvas",
+  "subject": "https://doi.org/10.5281/zenodo.24404958",
+  "subtitles": [
+    "zh",
+    "en"
+  ],
+  "summary": "A worked example of prescribed jumps and recovery by remainder counts, from the version 2 paper by Haobo Ma and Wenlin Zhang.",
+  "summary_zh": "用一个算例讲解如何指定最大跳距、如何由余数列的计数恢复半群。依据 Haobo Ma 和 Wenlin Zhang 的第 2 版论文。",
+  "title": "The missing numbers and their mirror partners",
+  "title_zh": "缺失的数与它们的镜像伙伴"
+}

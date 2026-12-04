@@ -1,0 +1,100 @@
+\documentclass{beamer}
+\input{tbook-deck}
+\title{Which jump sets realize a numerical semigroup?}
+\subtitle{Prescribed maxima and reduced spectral data}
+\author{Haobo Ma and Wenlin Zhang (paper authors)}
+\institute{ChronoAI Pte Ltd, Singapore; National University of Singapore (Zhang)}
+\date{Version 2 \quad \href{https://doi.org/10.5281/zenodo.24404958}{Paper DOI}}
+\begin{document}
+
+% Manuscript: Sections 1--3
+\begin{frame}
+  \titlepage
+  \note{Credit the accepted paper to Haobo Ma and Wenlin Zhang. The question comes from V\'elez Caicedo and Cadavid. We first construct the target using arithmetic and then explain how stable graph data recover it.}
+\end{frame}
+
+% Manuscript: Sections 1--3
+\begin{frame}{Outline}
+  \tableofcontents
+  \note{The same example will appear twice: first to test the longest jump, then to illustrate reconstruction by remainders.}
+\end{frame}
+
+\section{Prescribing the maximum}
+\subsection{The example and the criterion}
+% Manuscript: Sections 1--2, Theorem 2 and example
+\begin{frame}{The longest jump changes what is possible}
+  Adding copies of $3$ and $5$ misses exactly $1,2,4,7$.
+  For jump length $s$ and maximum $M$, the pair of generators is $M-s,M+s$; include $M$ as well.
+  \medskip
+  \begin{center}
+    \begin{tabular}{c|cc|l}
+      $M$ & Partner of $3$ & Partner of $5$ & Outcome \\
+      \hline
+      $5$ & $7$ & $5$ & Fails: $7$ is a gap \\
+      $8$ & $13$ & $11$ & Works: $S=\{3,5,8\}$
+    \end{tabular}
+  \end{center}
+  \note{The consecutive values $8,9,10$ let us add $3$ repeatedly to obtain the rest. With $M=8$, a jump of $5$ gives $3$ and $13$, and a jump of $3$ gives $5$ and $11$. With $M=5$, a jump of $2$ would force $7$ into the target. The other candidates below $8$ are $3$ and $6$; the partner of $5$ fails in both cases.}
+\end{frame}
+
+% Manuscript: Section 2, Theorem 2
+\begin{frame}{The mirror test is exact}
+  \begin{bookresult}{thm-criterion}
+    With $H$ the minimal positive generators of $T$, the test is
+    \[ M\in T,\qquad h<2M\ \hbox{and}\ 2M-h\in T\quad(h\in H). \]
+    The least jump set is $\{M\}\cup\{|M-h|:h\in H,\ h\ne M\}$.
+  \end{bookresult}
+  \note{An indecomposable cannot be assembled from smaller positive generators, so it must appear directly. The endpoint $2M=M+M$ is decomposable. Each $h\ne M$ forces the jump $|M-h|$ and its mirror. Conversely the constructed generators stay inside $T$ and contain $H$. Their common divisors divide two consecutive large members of $T$, so the jumps have gcd one.}
+\end{frame}
+
+% Manuscript: Sections 1--2, Lemma 1 and Corollaries 3--4
+\begin{frame}{A finite test for the least maximum}
+  Let $c$ start the gap-free tail and let $m$ be the least positive member.
+  \begin{itemize}
+    \item Above the generator bound, mirrors stay in the gap-free tail.
+    \item Every $M\ge\max\{1,c+m-1\}$ works, so the least one is found by a finite search.
+    \item If the tail begins at $m$ and there are no smaller positive members, the exact threshold is $\lceil(3m-1)/2\rceil$.
+  \end{itemize}
+  \note{The bound follows because $h\ge c+m$ and $h>m$ imply a decomposition $h=m+(h-m)$. For an ordinary semigroup the last indecomposable is $2m-1$, so the most stringent mirror test is $2M-(2m-1)\ge m$. When $T=\mathbb N$, $m=1$ and every positive maximum works.}
+\end{frame}
+
+\section{Reading stable spectral data}
+\subsection{Sufficiency and its limits}
+% Manuscript: Section 3, equations (3)--(4) and Corollary 5
+\begin{frame}{Count the gaps in each remainder column}
+  \begin{bookresult}{cor-recover}
+    For $M\ge2$, use stable global dimensions at $D,D+2$ and restricted dimensions at $D$ for $n\equiv-t\pmod M$, $1\le t\le M-2$.
+  \end{bookresult}
+  \begin{enumerate}
+    \item Global difference $2M+1$ gives $M$; a global value gives total gaps $g$.
+    \item The restrictions give $g_1,\ldots,g_{M-2}$; $g_0=0$ and the last count follows by subtraction.
+    \item In column $t$, the first member is $t+Mg_t$.
+  \end{enumerate}
+  \note{These are dimensions of spans of products of normalized trace functions, not individual eigenvalues. The formulas of V\'elez Caicedo and Cadavid apply only in a common stable range. For $M=2$, the restricted list is empty. For $M=1$, the target is $\mathbb N$. In the example $M=8$, the final column's single gap is $7$, and its first member is $15$.}
+\end{frame}
+
+% Manuscript: Section 3, Corollary 6 and closing paragraph
+\begin{frame}{Same global counts, different gaps}
+  \begin{bookresult}{cor-prime}
+    At each prime $M\ge5$, the targets missing $\{1,2\}$ and $\{1,3\}$ give identical eventual data at all proper divisor moduli, even with global data.
+  \end{bookresult}
+  Both have two gaps. The only positive proper divisor is $1$.
+  \medskip
+  Sufficiency is not a claim that every measurement is necessary.
+  \note{The two targets have conductors $3$ and $4$ and maximal generators $5$, so both can be realized at any $M\ge5$. Modulo $1$ no graph orders are removed, and the stable global formula only sees $M$ and the total number of gaps. This says nothing about low-degree data or nondivisor moduli.}
+\end{frame}
+
+% Manuscript: Sections 1 and 4; bibliography
+\begin{frame}{What is established, and by which source?}
+  \small
+  \begin{itemize}
+    \item Ma and Zhang, \href{https://doi.org/10.5281/zenodo.24404958}{version 2, CC BY 4.0}: prescribed maximum, bounds and spectral consequences by written proof.
+    \item V\'elez Caicedo and Cadavid, \href{https://arxiv.org/abs/2611.14316v1}{arXiv:2611.14316v1}: questions in Section 5 and the stable dimension formulas used here.
+    \item The existing Lean theorem formalizes existence with a freely chosen maximum, not the fixed-maximum criterion or spectral reconstruction.
+  \end{itemize}
+  \note{The original problem does not prescribe a maximum. The literature supplies the spectral formulas rather than the fixed-maximum arithmetic. The written results and the Lean existence theorem have different scopes, even though all targets are numerical semigroups.}
+\end{frame}
+\appendix
+% Manuscript: Section 4, coverage and verification
+\FormalVerification
+\end{document}

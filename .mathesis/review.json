@@ -1,0 +1,40 @@
+{
+  "results": {
+    "cor-large": {
+      "compared_public_gid": "D5/S3/Arith/Additive/NumericalSemigroupRealizability.result",
+      "comparison_commit": "8acf7efa41af7fc9ddbbd39571e7ef73462f4509",
+      "comparison_verdict": "special case",
+      "scope": "The existential clause alone is covered (including the full monoid); the theorem picks its own M and generating set. It does not give all M above max(c,max G), the explicit set at a specified M or its cardinality, the uniform bound or least-M finite search."
+    },
+    "cor-ordinary": {
+      "compared_public_gid": null,
+      "comparison_commit": "8acf7efa41af7fc9ddbbd39571e7ef73462f4509",
+      "comparison_verdict": "none",
+      "scope": "The existence theorem applies to ordinary semigroups as inputs but neither isolates the family nor gives the iff threshold ceil((3m−1)/2) for each m≥1; no corresponding frozen threshold declaration was found."
+    },
+    "cor-prime": {
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "scope": "The targeted search at the book pin found no matching result for each prime M≥5, with distinct defect semigroups but identical eventual global and proper-divisor data. The existence theorem gives neither simultaneous realizations at prescribed M nor dimension equality."
+    },
+    "cor-recover": {
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "comparison_verdict": "none",
+      "scope": "The targeted search at the book pin found no matching stable-dimension reconstruction for the two global and M−2 signed residue values. The paper-linked Lean existence theorem has no spectral statements, no common stable range and no reconstruction for the M=1,2 boundaries."
+    },
+    "lem-generators": {
+      "compared_public_gid": null,
+      "comparison_commit": "8acf7efa41af7fc9ddbbd39571e7ef73462f4509",
+      "comparison_verdict": "none",
+      "scope": "The inspected existence proof uses finite generation and consecutive positive elements but has no declaration identifying all indecomposables, proving their unique minimal generation and gcd, or bounding their maximum by max(m,c+m−1)."
+    },
+    "thm-criterion": {
+      "compared_public_gid": "D5/S3/Arith/Additive/NumericalSemigroupRealizability.result",
+      "comparison_commit": "8acf7efa41af7fc9ddbbd39571e7ef73462f4509",
+      "comparison_verdict": "variant",
+      "scope": "The closest frozen theorem chooses some M for each cofinite monoid, including the full monoid. It has no quantifier over each positive prescribed M, iff test, strict 2M endpoint, reflection construction, or inclusion/cardinality minimality."
+    }
+  }
+}
